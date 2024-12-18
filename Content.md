@@ -5,5 +5,4 @@
 * [Automating MLOps: Strategies for Different DataFrame Types](https://github.com/irismowgood/DataScienceTutorials/blob/main/mlops-dataframe-automation.md)
 * [Data Analysis and Visualization: Turning Data into Insights](https://github.com/irismowgood/DataScienceTutorials/blob/main/data-analysis-visualization-blog.md)
 * [Automated Data Analysis and Visualization: A Comprehensive Guide](https://github.com/irismowgood/DataScienceTutorials/blob/main/automated-data-analysis-visualization.md)
-> Data Science Machine Learning Models
-> > Index Stocks Trends and Monitor
+
